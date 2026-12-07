@@ -22,7 +22,7 @@ Currently, I drive Data and AI initiatives to optimize worldwide store efficienc
 ---
 
 ### 🌟 Side Projects & Volunteering
-*   **[Faqt.fr](https://faq-t.fr)** (Co-Creator) — Developed an AI-powered platform designed to foster constructive online debates through real-time fact-checking and combating misinformation.
+*   **[Faqt.fr](https://faqt.fr/)** (Co-Creator) — Developed an AI-powered platform designed to foster constructive online debates through real-time fact-checking and combating misinformation.
 
 ---
 
