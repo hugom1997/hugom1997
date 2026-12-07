@@ -21,15 +21,6 @@ Currently, I drive Data and AI initiatives to optimize worldwide store efficienc
 
 ---
 
-### 📊 My Engineering Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=hugom1997&show_icons=true&theme=radical&include_all_commits=true" alt="Hugo's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hugom1997&layout=compact&theme=radical" alt="Most Used Languages" width="48%" />
-</p>
-
----
-
 ### 🌟 Side Projects & Volunteering
 *   **[Faqt.fr](https://faq-t.fr)** (Co-Creator) — Developed an AI-powered platform designed to foster constructive online debates through real-time fact-checking and combating misinformation.
 
