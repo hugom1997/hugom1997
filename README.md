@@ -28,5 +28,4 @@ Currently, I drive Data and AI initiatives to optimize worldwide store efficienc
 
 ### 📫 Connect with me
 
-*   💼 LinkedIn: [Hugo Mallet](https://linkedin.com/in/hugo-mallet-0ae22e26) *(remplacez par votre vrai lien personnalisé)*
-*   📧 Email: [hugom1997@gmail.com](mailto:hugom1997@gmail.com)
+*   💼 LinkedIn: [Hugo Mallet](https://linkedin.com/in/hugo-mallet-0ae22e26)
